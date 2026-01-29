@@ -89,7 +89,7 @@ export function Instructions() {
               <li className="flex items-start gap-2">
                 <span className="text-blue-600 font-bold mt-1">•</span>
                 <span>
-                  <strong>No Opportunity Creation:</strong> The conversion is set to NOT create opportunities (doNotCreateOpportunity: true)
+                  <strong>Opportunity Creation:</strong> The conversion is set to create opportunities (doNotCreateOpportunity: false)
                 </span>
               </li>
               <li className="flex items-start gap-2">

@@ -18,7 +18,7 @@ export function buildSOAPBody(lead: LeadData, sessionId: string): string {
 <urn:ownerId>${lead.ownerId}</urn:ownerId>
 <urn:accountId>${lead.accountId}</urn:accountId>
 <urn:contactId>${lead.contactId}</urn:contactId>
-<urn:doNotCreateOpportunity>true</urn:doNotCreateOpportunity>
+<urn:doNotCreateOpportunity>false</urn:doNotCreateOpportunity>
 <urn:convertedStatus>Convertido</urn:convertedStatus>
 </urn:leadConverts>
 </urn:convertLead>
